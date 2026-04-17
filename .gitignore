@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Local secrets
+.env
+
+# Project outputs
+output/
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+.vscode/
